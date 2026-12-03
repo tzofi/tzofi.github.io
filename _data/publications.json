@@ -56,7 +56,8 @@
       1
     ],
     "video": "img/pubthumbs/coloringplato.mp4",
-    "hover": true
+    "hoverstill": true,
+    "stilllabel": "Input view"
   },
   {
     "id": "implicitlidar2025",
@@ -156,7 +157,10 @@
     "categories": [
       1
     ],
-    "thumbfit": "contain"
+    "thumbfit": "contain",
+    "video": "img/pubthumbs/sb3d.mp4",
+    "hoverstill": true,
+    "videopos": "right center"
   },
   {
     "id": "whatifeye",
@@ -325,7 +329,9 @@
     ],
     "thumbpos": "center 25%",
     "video": "img/pubthumbs/platonerf2023.mp4",
-    "hover": true
+    "hoverstill": true,
+    "videopos": "center 25%",
+    "stilllabel": "Input view"
   },
   {
     "id": "diser2023",

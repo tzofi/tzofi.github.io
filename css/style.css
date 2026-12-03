@@ -141,6 +141,22 @@ p { margin-bottom: 0.9em; }
 
 .thumbbox .pubhover { opacity: 0; transition: opacity 0.25s ease; }
 .pub.hovering .thumbbox .pubhover { opacity: 1; }
+.thumbbox .pubstill { opacity: 0; transition: opacity 0.25s ease; background: #fff; }
+.pub.hovering .thumbbox .pubstill { opacity: 1; }
+.thumbbox .stilllabel {
+	position: absolute;
+	top: 6px;
+	left: 6px;
+	padding: 1px 6px;
+	background: rgba(0, 0, 0, 0.6);
+	color: #fff;
+	font-size: 12px;
+	line-height: 1.5;
+	opacity: 0;
+	transition: opacity 0.25s ease;
+	pointer-events: none;
+}
+.pub.hovering .thumbbox .stilllabel { opacity: 1; }
 
 
 

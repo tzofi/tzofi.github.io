@@ -52,7 +52,7 @@ layout: default
 		<div class='row pub{% if pub.selected %} selected{% endif %}{% for c in pub.categories %} c{{ c }}{% endfor %}{% if pub.preprint %} preprint{% endif %}'>
 
 			<div class='col-lg-3 col-md-4 col-xs-4 pubimagesection'>
-				{% unless pub.nothumb %}{% capture fitstyle %}{% if pub.thumbpos or pub.thumbfit %} style='{% if pub.thumbfit %}object-fit: {{ pub.thumbfit }};{% endif %}{% if pub.thumbpos %}object-position: {{ pub.thumbpos }};{% endif %}'{% endif %}{% endcapture %}{% capture thumb %}<span class='thumbbox'{% if pub.thumbbg %} style='background: {{ pub.thumbbg }};'{% endif %}>{% if pub.video and pub.hover %}<img class='pubimage' src='img/pubthumbs/{{ pub.id }}.png' alt='' loading='lazy'{{ fitstyle }}/><video class='pubimage pubhover' src='{{ pub.video }}' muted loop playsinline preload='none'{{ fitstyle }}></video>{% elsif pub.video %}<video class='pubimage pubvideo' src='{{ pub.video }}' poster='img/pubthumbs/{{ pub.id }}.png' autoplay muted loop playsinline preload='auto'{{ fitstyle }}></video>{% else %}<img class='pubimage' src='img/pubthumbs/{{ pub.id }}.png' alt='' loading='lazy'{{ fitstyle }}/>{% endif %}</span>{% endcapture %}{% if pub.links.size > 0 %}<a target='_blank' href='{{ mainlink | strip }}'>{{ thumb }}</a>{% else %}{{ thumb }}{% endif %}{% endunless %}
+				{% unless pub.nothumb %}{% capture fitstyle %}{% if pub.thumbpos or pub.thumbfit %} style='{% if pub.thumbfit %}object-fit: {{ pub.thumbfit }};{% endif %}{% if pub.thumbpos %}object-position: {{ pub.thumbpos }};{% endif %}'{% endif %}{% endcapture %}{% capture thumb %}<span class='thumbbox'{% if pub.thumbbg %} style='background: {{ pub.thumbbg }};'{% endif %}>{% if pub.video and pub.hoverstill %}<video class='pubimage pubvideo' src='{{ pub.video }}' poster='img/pubthumbs/{{ pub.id }}-poster.png' autoplay muted loop playsinline preload='auto'{% if pub.videopos %} style='object-position: {{ pub.videopos }};'{% endif %}></video><img class='pubimage pubstill' src='img/pubthumbs/{{ pub.id }}.png' alt='' loading='lazy'{{ fitstyle }}/>{% if pub.stilllabel %}<span class='stilllabel'>{{ pub.stilllabel }}</span>{% endif %}{% elsif pub.video and pub.hover %}<img class='pubimage' src='img/pubthumbs/{{ pub.id }}.png' alt='' loading='lazy'{{ fitstyle }}/><video class='pubimage pubhover' src='{{ pub.video }}' muted loop playsinline preload='none'{{ fitstyle }}></video>{% elsif pub.video %}<video class='pubimage pubvideo' src='{{ pub.video }}' poster='img/pubthumbs/{{ pub.id }}.png' autoplay muted loop playsinline preload='auto'{{ fitstyle }}></video>{% else %}<img class='pubimage' src='img/pubthumbs/{{ pub.id }}.png' alt='' loading='lazy'{{ fitstyle }}/>{% endif %}</span>{% endcapture %}{% if pub.links.size > 0 %}<a target='_blank' href='{{ mainlink | strip }}'>{{ thumb }}</a>{% else %}{{ thumb }}{% endif %}{% endunless %}
 			</div>
 
 			<div class='col-lg-9 col-md-8 col-xs-8 pubtextsection'>
@@ -122,17 +122,17 @@ layout: default
 	});
 	show('selected');
 
-	// Hover videos: show the still, play the video while the pointer is over the paper.
+	// Hover swaps: play a video over a still (pubhover), or show a still over a looping video (pubstill).
 	document.querySelectorAll('.pub').forEach(function (row) {
 		var v = row.querySelector('video.pubhover');
-		if (!v) return;
+		if (!v && !row.querySelector('.pubstill')) return;
 		row.addEventListener('mouseenter', function () {
 			row.classList.add('hovering');
-			var p = v.play(); if (p && p.catch) p.catch(function () {});
+			if (v) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
 		});
 		row.addEventListener('mouseleave', function () {
 			row.classList.remove('hovering');
-			setTimeout(function () { if (!row.classList.contains('hovering')) { v.pause(); v.currentTime = 0; } }, 250);
+			if (v) setTimeout(function () { if (!row.classList.contains('hovering')) { v.pause(); v.currentTime = 0; } }, 250);
 		});
 	});
 
