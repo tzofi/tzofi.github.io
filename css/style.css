@@ -104,10 +104,10 @@ p { margin-bottom: 0.9em; }
 
 /* Publications -------------------------------------------------*/
 
-.pubfilter a { cursor: pointer; }
-.pubfilter a.active { color: #222; font-weight: 600; text-decoration: none; cursor: default; }
+.pubfilter a { cursor: pointer; display: inline-block; padding-bottom: 2px; border-bottom: 2px solid transparent; line-height: 1.2; }
+.pubfilter a:hover { text-decoration: none; border-bottom-color: #c9d9e8; }
+.pubfilter a.active { color: #222; font-weight: 600; text-decoration: none; cursor: default; border-bottom-color: #3277a8; }
 .pubfilter a.qbadge img { width: 18px; height: 18px; vertical-align: -3px; border-radius: 50%; }
-.pubfilter a.qbadge.active img { box-shadow: 0 0 0 2px #fff, 0 0 0 3.5px #333; }
 .pubfilter a.qbadge:hover img { opacity: 0.8; }
 .pub[hidden] { display: none !important; }
 
