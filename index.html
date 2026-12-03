@@ -5,25 +5,21 @@ layout: default
 <div class='mainitem' id='about'>
 	<div class='hidden-md hidden-lg mainheader'>About</div>
 	<p>
-	Tzofi Klinghoffer is a PhD candidate at the <a target='_blank' href='https://www.media.mit.edu/'>MIT Media Lab</a>, advised by <a target='_blank' href='https://www.media.mit.edu/people/raskar/overview/'>Prof. Ramesh Raskar</a>. He works at the intersection of artificial intelligence, computer vision, and sensing, with expertise in single-photon vision. His research asks how machines can discover new ways to sense the world, through two complementary directions:
+	I am a PhD candidate at the <a target='_blank' href='https://www.media.mit.edu/'>MIT Media Lab</a>, advised by <a target='_blank' href='https://www.media.mit.edu/people/raskar/overview/'>Prof. Ramesh Raskar</a>. I work at the intersection of artificial intelligence, computer vision, and sensing, with expertise in single-photon vision.
 	</p>
-	<ul class='directions'>
-		<li><i>Learning from sensors:</i> what information can measurements reveal? (physics-based learning, sensor foundation models)</li>
-		<li><i>Learning for sensors:</i> what should we measure, and how? (task-driven design, data-driven simulation)</li>
-	</ul>
-	<p id='research'>
-	The two directions work as a loop. Learning for sensors proposes candidate sensing systems and predicts what they would measure. Learning from sensors interprets those measurements and scores them on the task, which guides the next design. The aim is to discover new ways of sensing the world, with sensing, perception, and action co-designed around a downstream task.
-	</p>
-
-	<div class='overview'>
-		<img src='/img/research_overview.png' alt='Learning from sensors asks what measurements can reveal; learning for sensors asks what to measure and how. The two are linked by task performance and predicted measurements.'/>
-	</div>
-
 	<p>
-	During his PhD, Tzofi has collaborated with <a target='_blank' href='https://about.meta.com/realitylabs/'>Meta Reality Labs</a> and <a target='_blank' href='https://www.nvidia.com/en-us/research/'>NVIDIA Research</a>, and was part of the founding team at <a target='_blank' href='https://www.codemetal.ai/'>Code Metal</a>. Previously, he was a software engineer in Alexa AI at <a target='_blank' href='https://www.amazon.science/'>Amazon</a> and an AI researcher at <a target='_blank' href='https://www.ll.mit.edu/'>MIT Lincoln Laboratory</a>. Tzofi is a <a target='_blank' href='https://ndseg.sysplus.com/'>DoD NDSEG Fellow</a>, <a target='_blank' href='https://www.qualcomm.com/research/university-relations/innovation-fellowship/2023-north-america'>Qualcomm Innovation Fellow</a>, and <a target='_blank' href='https://www.draper.com/education-programs/draper-scholars-program'>Draper Scholar</a>. He received his SM from MIT and his BS in Computer Science from <a target='_blank' href='https://www.ua.edu/'>The University of Alabama</a>.
+	Evolution shapes an animal's senses, brain, and behavior together. I aim to bring this principle to machines: rather than treating sensors as fixed inputs, can we jointly design sensing, perception, and action around what a machine needs to accomplish? My research approaches this challenge through three questions:
+	</p>
+	<ol class='directions'>
+		<li>How do we use AI to extract hidden information with different sensors (RGB, single-photon lidar, radar, x-ray, etc.)?</li>
+		<li>How do we simulate sensor measurements from data (neural fields, generative models, etc.)?</li>
+		<li>How do we use the models from (1) and simulators from (2) to discover new ways to sense the world?</li>
+	</ol>
+	<p>
+	During my PhD, I have collaborated with <a target='_blank' href='https://about.meta.com/realitylabs/'>Meta Reality Labs</a> and <a target='_blank' href='https://www.nvidia.com/en-us/research/'>NVIDIA Research</a>, and I was part of the founding team at <a target='_blank' href='https://www.codemetal.ai/'>Code Metal</a>. Previously, I was a software engineer in Alexa AI at <a target='_blank' href='https://www.amazon.science/'>Amazon</a> and an AI researcher at <a target='_blank' href='https://www.ll.mit.edu/'>MIT Lincoln Laboratory</a>. I am a <a target='_blank' href='https://ndseg.sysplus.com/'>DoD NDSEG Fellow</a>, <a target='_blank' href='https://www.qualcomm.com/research/university-relations/innovation-fellowship/2023-north-america'>Qualcomm Innovation Fellow</a>, and <a target='_blank' href='https://www.draper.com/education-programs/draper-scholars-program'>Draper Scholar</a>. I received my SM from MIT and my BS in Computer Science from <a target='_blank' href='https://www.ua.edu/'>The University of Alabama</a>.
 	</p>
 
-	<div class='jobmarket'>Tzofi is on the faculty job market this cycle. You can find his research statement <a target='_blank' href='/pdf/research_statement.pdf'>here</a>.</div>
+	<div class='jobmarket'>I am on the faculty job market this cycle. You can find my research statement <a target='_blank' href='/pdf/research_statement.pdf'>here</a>.</div>
 </div>
 
 
@@ -45,7 +41,7 @@ layout: default
 <div class='mainitem' id='publications'>
 
 	<div class='mainheader'>Publications
-		<span class='headernote pubfilter'><a data-filter='selected' class='active'>Selected</a> &nbsp;/&nbsp; <a data-filter='all'>All</a></span>
+		<span class='headernote pubfilter'><a data-filter='selected' class='active'>Selected</a> / <a data-filter='c1' class='qbadge' title='Extract hidden information' aria-label='Extract hidden information'><img src='/img/q1.png' alt='1'/></a> / <a data-filter='c2' class='qbadge' title='Simulate sensor measurements' aria-label='Simulate sensor measurements'><img src='/img/q2.png' alt='2'/></a> / <a data-filter='c3' class='qbadge' title='Discover new ways to sense' aria-label='Discover new ways to sense'><img src='/img/q3.png' alt='3'/></a> / <a data-filter='all'>All</a> / <a data-filter='preprint'>Preprints</a></span>
 	</div>
 	<div class='pubnote'>* indicates equal contribution</div>
 
@@ -53,16 +49,16 @@ layout: default
 
 		{% capture mainlink %}{% assign firstlink = pub.links[0] %}{% if firstlink.target %}{{ firstlink.target }}{% else %}/{% endif %}{% endcapture %}
 
-		<div class='row pub{% if pub.selected %} selected{% endif %}'>
+		<div class='row pub{% if pub.selected %} selected{% endif %}{% for c in pub.categories %} c{{ c }}{% endfor %}{% if pub.preprint %} preprint{% endif %}'>
 
 			<div class='col-lg-3 col-md-4 col-xs-4 pubimagesection'>
-				<a target='_blank' href='{{ mainlink | strip }}'><img class='pubimage' src='img/pubthumbs/{{ pub.id }}.png' alt='' loading='lazy'/></a>
+				{% unless pub.nothumb %}{% if pub.links.size > 0 %}<a target='_blank' href='{{ mainlink | strip }}'><img class='pubimage' src='img/pubthumbs/{{ pub.id }}.png' alt='' loading='lazy'/></a>{% else %}<img class='pubimage' src='img/pubthumbs/{{ pub.id }}.png' alt='' loading='lazy'/>{% endif %}{% endunless %}
 			</div>
 
 			<div class='col-lg-9 col-md-8 col-xs-8 pubtextsection'>
-				<div class='pubtitle'><a target='_blank' href='{{ mainlink | strip }}'>{{ pub.title }}</a></div>
+				<div class='pubtitle'>{% if pub.links.size > 0 %}<a target='_blank' href='{{ mainlink | strip }}'>{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</div>
 				<div class='pubauthors'>{{ pub.authors | join: ', ' }}</div>
-				<div><span class='pubvenue'>{{ pub.venue }}{% if pub.date != "" %} {{ pub.date }}{% endif %}</span>{% if pub.award %}<span class='pubaward'>, {{ pub.award }}</span>{% endif %}</div>
+				<div><span class='pubvenue'>{{ pub.venue }}{% if pub.date != "" %} {{ pub.date }}{% endif %}</span>{% if pub.award %}<span class='pubaward'>, {{ pub.award }}</span>{% endif %}{% for c in pub.categories %}{% if c == 1 %}{% assign cname = 'Extract hidden information' %}{% elsif c == 2 %}{% assign cname = 'Simulate sensor measurements' %}{% else %}{% assign cname = 'Discover new ways to sense' %}{% endif %}<img class='pubtag' src='/img/q{{ c }}.png' alt='{{ c }}' title='{{ cname }}'/>{% endfor %}</div>
 				<div class='publinks'>
 					{% for link in pub.links %}<a target='_blank' href='{{ link.target }}'>{{ link.name }}</a>{% endfor %}
 				</div>
@@ -116,8 +112,9 @@ layout: default
 <script>
 (function () {
 	var links = document.querySelectorAll('.pubfilter a');
+	var pubs = document.querySelectorAll('.pub');
 	function show(mode) {
-		document.body.classList.toggle('selected-only', mode === 'selected');
+		pubs.forEach(function (p) { p.hidden = !(mode === 'all' || p.classList.contains(mode)); });
 		links.forEach(function (a) { a.classList.toggle('active', a.dataset.filter === mode); });
 	}
 	links.forEach(function (a) {

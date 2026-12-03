@@ -1,5 +1,57 @@
 [
   {
+    "id": "radgb",
+    "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
+    "authors": [
+      "Merav Keidar*",
+      "<b>Tzofi Klinghoffer*</b>",
+      "Tomer Borreda",
+      "Or Litany"
+    ],
+    "venue": "Preprint coming soon",
+    "date": "",
+    "links": [],
+    "preprint": true,
+    "categories": [
+      2
+    ],
+    "selected": true
+  },
+  {
+    "id": "photonjepa",
+    "title": "PhotonJEPA: Self-Supervised Learning in Low Light with Single-Photon Cameras",
+    "authors": [
+      "<b>Tzofi Klinghoffer</b>",
+      "Siddharth Somasundaram",
+      "Paul Liang",
+      "Ramesh Raskar"
+    ],
+    "venue": "Preprint coming soon",
+    "date": "",
+    "links": [],
+    "preprint": true,
+    "categories": [
+      1
+    ]
+  },
+  {
+    "id": "coloringplato",
+    "title": "Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR",
+    "authors": [
+      "Eli Underwood*",
+      "<b>Tzofi Klinghoffer*</b>",
+      "Leslie Collins",
+      "Ramesh Raskar"
+    ],
+    "venue": "Preprint coming soon",
+    "date": "",
+    "links": [],
+    "preprint": true,
+    "categories": [
+      1
+    ]
+  },
+  {
     "id": "implicitlidar2025",
     "title": "Task-Driven Implicit Representations for Automated Design of LiDAR Systems",
     "authors": [
@@ -28,6 +80,9 @@
         "name": "Code",
         "target": "https://github.com/NikhilBehari/implicitlidar"
       }
+    ],
+    "categories": [
+      3
     ]
   },
   {
@@ -50,7 +105,11 @@
         "name": "Paper",
         "target": "https://arxiv.org/pdf/2511.17484"
       }
-    ]
+    ],
+    "categories": [
+      1
+    ],
+    "preprint": true
   },
   {
     "id": "sb3d",
@@ -84,7 +143,10 @@
         "target": "https://github.com/facebookresearch/shoot-bounce-3d"
       }
     ],
-    "selected": true
+    "selected": true,
+    "categories": [
+      1
+    ]
   },
   {
     "id": "whatifeye",
@@ -119,7 +181,9 @@
         "target": "https://github.com/cambrian-org/ACI"
       }
     ],
-    "selected": true
+    "categories": [
+      3
+    ]
   },
   {
     "id": "bls3d",
@@ -151,6 +215,9 @@
         "name": "Code",
         "target": "https://github.com/NikhilBehari/bls3d"
       }
+    ],
+    "categories": [
+      1
     ]
   },
   {
@@ -170,6 +237,9 @@
         "name": "Paper",
         "target": "https://arxiv.org/abs/2411.06181v1"
       }
+    ],
+    "categories": [
+      1
     ]
   },
   {
@@ -195,6 +265,9 @@
         "name": "Paper",
         "target": "https://mit-genai.pubpub.org/pub/bcfcb6lu"
       }
+    ],
+    "categories": [
+      3
     ]
   },
   {
@@ -234,7 +307,10 @@
         "target": "https://news.mit.edu/2024/researchers-leverage-shadows-model-3d-scenes-blocked-objects-0618"
       }
     ],
-    "selected": true
+    "selected": true,
+    "categories": [
+      1
+    ]
   },
   {
     "id": "diser2023",
@@ -265,7 +341,10 @@
         "target": "https://github.com/tzofi/diser"
       }
     ],
-    "selected": true
+    "selected": true,
+    "categories": [
+      3
+    ]
   },
   {
     "id": "viewpoints2023",
@@ -310,7 +389,9 @@
         "target": "https://www.youtube.com/watch?v=SVt1UTtxbSY"
       }
     ],
-    "selected": true
+    "categories": [
+      2
+    ]
   },
   {
     "id": "glossyobjects2022",
@@ -346,6 +427,9 @@
         "name": "MIT News",
         "target": "https://news.mit.edu/2023/using-reflections-shiny-objects-camera-0510"
       }
+    ],
+    "categories": [
+      1
     ]
   },
   {
@@ -365,6 +449,9 @@
         "name": "Paper",
         "target": "https://arxiv.org/pdf/2204.09871.pdf"
       }
+    ],
+    "categories": [
+      3
     ]
   },
   {
@@ -393,6 +480,9 @@
         "name": "Code",
         "target": "https://github.com/ktiwary2/neural_shadow_fields"
       }
+    ],
+    "categories": [
+      1
     ]
   },
   {
