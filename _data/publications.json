@@ -8,9 +8,25 @@
       "Tomer Borreda",
       "Or Litany"
     ],
-    "venue": "Preprint coming soon",
-    "date": "",
-    "links": [],
+    "venue": "Preprint",
+    "date": "2026",
+    "links": [
+      {
+        "type": "link",
+        "name": "Project page",
+        "target": "https://radgb.github.io/"
+      },
+      {
+        "type": "link",
+        "name": "Paper",
+        "target": "https://radgb.github.io/static/RadGB.pdf"
+      },
+      {
+        "type": "link",
+        "name": "Code",
+        "target": "https://github.com/RadGB/RadGB"
+      }
+    ],
     "preprint": true,
     "categories": [
       2
