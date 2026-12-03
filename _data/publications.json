@@ -1,7 +1,7 @@
 [
   {
     "id": "radgb",
-    "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
+    "title": "<span style='color:#b63831'>Rad</span><span style='color:#447b3b'>G</span><span style='color:#2f63ba'>B</span>: Joint Radar-RGB Driving Video Generation, Rain or Shine",
     "authors": [
       "Merav Keidar*",
       "<b>Tzofi Klinghoffer*</b>",
@@ -15,7 +15,8 @@
     "categories": [
       2
     ],
-    "selected": true
+    "selected": true,
+    "video": "img/pubthumbs/radgb.mp4"
   },
   {
     "id": "photonjepa",
@@ -33,7 +34,10 @@
     "categories": [
       1
     ],
-    "selected": true
+    "selected": true,
+    "thumbfit": "contain",
+    "thumbbg": "#000",
+    "video": "img/pubthumbs/photonjepa.mp4"
   },
   {
     "id": "coloringplato",
@@ -50,7 +54,9 @@
     "preprint": true,
     "categories": [
       1
-    ]
+    ],
+    "video": "img/pubthumbs/coloringplato.mp4",
+    "hover": true
   },
   {
     "id": "implicitlidar2025",
@@ -84,7 +90,8 @@
     ],
     "categories": [
       3
-    ]
+    ],
+    "thumbfit": "contain"
   },
   {
     "id": "radar2shape",
@@ -110,7 +117,8 @@
     "categories": [
       1
     ],
-    "preprint": true
+    "preprint": true,
+    "thumbfit": "contain"
   },
   {
     "id": "sb3d",
@@ -147,7 +155,8 @@
     "selected": true,
     "categories": [
       1
-    ]
+    ],
+    "thumbfit": "contain"
   },
   {
     "id": "whatifeye",
@@ -240,7 +249,8 @@
       }
     ],
     "categories": [
-      1
+      1,
+      2
     ]
   },
   {
@@ -269,7 +279,8 @@
     ],
     "categories": [
       3
-    ]
+    ],
+    "thumbfit": "contain"
   },
   {
     "id": "platonerf2023",
@@ -311,7 +322,10 @@
     "selected": true,
     "categories": [
       1
-    ]
+    ],
+    "thumbpos": "center 25%",
+    "video": "img/pubthumbs/platonerf2023.mp4",
+    "hover": true
   },
   {
     "id": "diser2023",
@@ -345,7 +359,8 @@
     "selected": true,
     "categories": [
       3
-    ]
+    ],
+    "thumbfit": "contain"
   },
   {
     "id": "viewpoints2023",
@@ -607,6 +622,7 @@
         "name": "Slides",
         "target": "https://ams.confex.com/ams/98Annual/webprogram/Handout/Paper333211/AMS%20Presentation.pdf"
       }
-    ]
+    ],
+    "thumbfit": "contain"
   }
 ]
