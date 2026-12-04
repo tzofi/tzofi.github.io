@@ -8,7 +8,7 @@
       "Tomer Borreda",
       "Or Litany"
     ],
-    "venue": "Preprint",
+    "venue": "arXiv",
     "date": "2026",
     "links": [
       {
@@ -19,7 +19,7 @@
       {
         "type": "link",
         "name": "Paper",
-        "target": "https://radgb.github.io/static/RadGB.pdf"
+        "target": "https://arxiv.org/abs/2612.05501"
       },
       {
         "type": "link",
@@ -43,9 +43,15 @@
       "Paul Liang",
       "Ramesh Raskar"
     ],
-    "venue": "Preprint coming soon",
-    "date": "",
-    "links": [],
+    "venue": "arXiv",
+    "date": "2026",
+    "links": [
+      {
+        "type": "link",
+        "name": "Paper",
+        "target": "https://arxiv.org/abs/2612.04983"
+      }
+    ],
     "preprint": true,
     "categories": [
       1
